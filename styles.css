@@ -5,6 +5,13 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
 a{color:inherit}
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: 285px;
+  object-fit: cover;
+  object-position: center;
+}
 .site-header{height:92px;max-width:1240px;margin:auto;padding:0 42px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
 .wordmark{text-decoration:none;font:800 15px/1.2 var(--display);letter-spacing:.12em}.wordmark span{display:block;margin-top:6px;font:500 10px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 nav{display:flex;gap:34px}nav a{text-decoration:none;color:var(--muted);font-size:13px;font-weight:600;transition:color .2s}nav a:hover,nav a.active{color:var(--teal-dark)}nav a.active{box-shadow:inset 0 -2px var(--rust);padding-bottom:7px}
